@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fun Game</title>
+  <style>
+    .btn {
+      cursor: pointer;
+      background-color: paleturquoise;
+      border-radius: 25px;
+      padding: 10px 15px;
+      text-align: center;
+      user-select: none;
+    }
+    #Pop-up-msg {
+      padding: 10px;
+      width: 500px;
+      height: 400px;
+      font-size: 2em;
+      border: 2px solid rgb(42, 51, 42);
+      background-color: purple;
+      box-shadow: 2px rgb(42, 51, 42);
+      transition: 0.5s;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      display: none;
+      color: white;
+    }
+    .game-container {
+      position: relative;
+      border: 2px solid black;
+      padding: 20px;
+      height: 200px;
+      width: 400px;
+      overflow: hidden;
+    }
+    .yesBox, .noBox {
+      width: 80px;
+      text-align: center;
+    }
+    .noBox {
+      position: absolute; /* allow movement */
+      bottom: 20px;
+      right: 20px;
+      height: 20px;
+    }
+    .yesBox {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+    }
+  </style>
+</head>
+<body id="body" style="display: flex; justify-content: center; align-items: center; background: linear-gradient(180deg, rgb(50, 128, 128), cyan, white); height: 100vh;">
+
+  <div class="game-container">
+    <h3 style="font-size: 2em; text-align: center;">Do you Love me?</h3>
+    <div class="yesBox btn">Yes</div>
+    <div class="noBox btn">No</div>
+  </div>
+  
+  <div id="Pop-up-msg">
+    <p>Thanks for Loving Me! 💜 Happy Valentine’s Day!</p>
+  </div>
+
+  <!-- Link external JS file -->
+  <script src="main.js"></script>
+</body>
+</html>
